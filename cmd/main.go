@@ -3,7 +3,7 @@ package main
 import (
 	"log"
 
-	"github.com/janghanul090801/spine-clean-architecture/application"
+	"github.com/hanull09/spine-clean-architecture/application"
 )
 
 func main() {

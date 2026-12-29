@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janghanul090801/spine-clean-architecture/domain"
-	"github.com/janghanul090801/spine-clean-architecture/domain/mocks"
-	"github.com/janghanul090801/spine-clean-architecture/usecase"
+	"github.com/hanull09/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/domain/mocks"
+	"github.com/hanull09/spine-clean-architecture/usecase"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"

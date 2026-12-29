@@ -7,8 +7,8 @@ import (
 
 	"github.com/DATA-DOG/go-sqlmock"
 	"github.com/google/uuid"
-	"github.com/janghanul090801/spine-clean-architecture/domain"
-	"github.com/janghanul090801/spine-clean-architecture/infra/repository"
+	"github.com/hanull09/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/infra/repository"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"github.com/uptrace/bun"

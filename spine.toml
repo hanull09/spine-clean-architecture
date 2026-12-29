@@ -1,4 +1,4 @@
-module = "github.com/janghanul090801/spine-clean-architecture"
+module = "github.com/hanull09/spine-clean-architecture"
 entrypoint = "./cmd"
 composition = "./application"
 port = 8080

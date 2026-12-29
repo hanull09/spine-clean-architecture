@@ -4,8 +4,8 @@ import (
 	"github.com/NARUBROWN/spine/pkg/api"
 	"github.com/NARUBROWN/spine/pkg/httpx"
 	"github.com/NARUBROWN/spine/pkg/spine"
-	"github.com/janghanul090801/spine-clean-architecture/domain"
-	"github.com/janghanul090801/spine-clean-architecture/interceptor"
+	"github.com/hanull09/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/interceptor"
 )
 
 type ProfileController struct {

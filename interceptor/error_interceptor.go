@@ -8,7 +8,7 @@ import (
 	"github.com/NARUBROWN/spine/core"
 	"github.com/NARUBROWN/spine/pkg/httperr"
 	spinectx "github.com/NARUBROWN/spine/pkg/spine"
-	"github.com/janghanul090801/spine-clean-architecture/internal/logger"
+	"github.com/hanull09/spine-clean-architecture/internal/logger"
 	"go.uber.org/zap"
 )
 

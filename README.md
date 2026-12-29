@@ -19,7 +19,7 @@
 ```bash
 cd your-workspace
 
-git clone https://github.com/janghanul090801/spine-clean-architecture.git
+git clone https://github.com/hanull09/spine-clean-architecture.git
 
 cd spine-clean-architecture
 ```

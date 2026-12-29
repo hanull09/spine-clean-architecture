@@ -3,10 +3,10 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/janghanul090801/spine-clean-architecture/config"
-	"github.com/janghanul090801/spine-clean-architecture/infra/database"
-	"github.com/janghanul090801/spine-clean-architecture/infra/migrations"
-	_ "github.com/janghanul090801/spine-clean-architecture/infra/migrations"
+	"github.com/hanull09/spine-clean-architecture/config"
+	"github.com/hanull09/spine-clean-architecture/infra/database"
+	"github.com/hanull09/spine-clean-architecture/infra/migrations"
+	_ "github.com/hanull09/spine-clean-architecture/infra/migrations"
 	"github.com/uptrace/bun/migrate"
 )
 

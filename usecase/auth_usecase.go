@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/janghanul090801/spine-clean-architecture/config"
-	"github.com/janghanul090801/spine-clean-architecture/domain"
-	"github.com/janghanul090801/spine-clean-architecture/internal/token"
+	"github.com/hanull09/spine-clean-architecture/config"
+	"github.com/hanull09/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/internal/token"
 	"golang.org/x/crypto/bcrypt"
 )
 

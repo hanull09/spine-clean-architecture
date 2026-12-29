@@ -8,14 +8,14 @@ import (
 	playground "github.com/NARUBROWN/spine-validator-playground"
 	"github.com/NARUBROWN/spine/pkg/boot"
 	"github.com/NARUBROWN/spine/pkg/constructor"
-	"github.com/janghanul090801/spine-clean-architecture/config"
-	controller2 "github.com/janghanul090801/spine-clean-architecture/controller"
-	"github.com/janghanul090801/spine-clean-architecture/infra/database"
-	"github.com/janghanul090801/spine-clean-architecture/infra/model"
-	"github.com/janghanul090801/spine-clean-architecture/infra/repository"
-	"github.com/janghanul090801/spine-clean-architecture/interceptor"
-	"github.com/janghanul090801/spine-clean-architecture/internal/logger"
-	"github.com/janghanul090801/spine-clean-architecture/usecase"
+	"github.com/hanull09/spine-clean-architecture/config"
+	controller2 "github.com/hanull09/spine-clean-architecture/controller"
+	"github.com/hanull09/spine-clean-architecture/infra/database"
+	"github.com/hanull09/spine-clean-architecture/infra/model"
+	"github.com/hanull09/spine-clean-architecture/infra/repository"
+	"github.com/hanull09/spine-clean-architecture/interceptor"
+	"github.com/hanull09/spine-clean-architecture/internal/logger"
+	"github.com/hanull09/spine-clean-architecture/usecase"
 )
 
 func BuildApplication() (spine.App, boot.Options, error) {

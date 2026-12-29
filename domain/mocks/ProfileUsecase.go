@@ -5,7 +5,7 @@ package mocks
 import (
 	context "context"
 
-	domain "github.com/janghanul090801/spine-clean-architecture/domain"
+	domain "github.com/hanull09/spine-clean-architecture/domain"
 	mock "github.com/stretchr/testify/mock"
 
 	uuid "github.com/google/uuid"

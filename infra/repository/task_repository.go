@@ -4,8 +4,8 @@ import (
 	"context"
 
 	"github.com/google/uuid"
-	"github.com/janghanul090801/spine-clean-architecture/domain"
-	"github.com/janghanul090801/spine-clean-architecture/infra/model"
+	"github.com/hanull09/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/infra/model"
 	"github.com/uptrace/bun"
 )
 

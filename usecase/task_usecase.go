@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/janghanul090801/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/domain"
 )
 
 type TaskUseCase struct {

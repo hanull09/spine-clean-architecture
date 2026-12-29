@@ -2,7 +2,7 @@ package token
 
 import (
 	"fmt"
-	"github.com/janghanul090801/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/domain"
 	"time"
 
 	"github.com/golang-jwt/jwt/v4"
@@ -11,11 +11,9 @@ import (
 func CreateAccessToken(user *domain.User, secret string, expiry int) (accessToken string, err error) {
 	exp := time.Now().Add(time.Hour * time.Duration(expiry)).Unix()
 	claims := &domain.JwtCustomClaims{
-		Name: user.Name,
-		ID:   user.ID,
-		StandardClaims: jwt.StandardClaims{
-			ExpiresAt: exp,
-		},
+		Name:      user.Name,
+		ID:        user.ID,
+		ExpiresAt: exp,
 	}
 	token := jwt.NewWithClaims(jwt.SigningMethodHS256, claims)
 	t, err := token.SignedString([]byte(secret))
@@ -27,10 +25,8 @@ func CreateAccessToken(user *domain.User, secret string, expiry int) (accessToke
 
 func CreateRefreshToken(user *domain.User, secret string, expiry int) (refreshToken string, err error) {
 	claimsRefresh := &domain.JwtCustomRefreshClaims{
-		ID: user.ID,
-		StandardClaims: jwt.StandardClaims{
-			ExpiresAt: time.Now().Add(time.Hour * time.Duration(expiry)).Unix(),
-		},
+		ID:        user.ID,
+		ExpiresAt: time.Now().Add(time.Hour * time.Duration(expiry)).Unix(),
 	}
 	token := jwt.NewWithClaims(jwt.SigningMethodHS256, claimsRefresh)
 	rt, err := token.SignedString([]byte(secret))
@@ -41,7 +37,7 @@ func CreateRefreshToken(user *domain.User, secret string, expiry int) (refreshTo
 }
 
 func IsAuthorized(requestToken string, secret string) (bool, error) {
-	_, err := jwt.Parse(requestToken, func(token *jwt.Token) (interface{}, error) {
+	_, err := jwt.Parse(requestToken, func(token *jwt.Token) (any, error) {
 		if _, ok := token.Method.(*jwt.SigningMethodHMAC); !ok {
 			return nil, fmt.Errorf("unexpected signing method: %v", token.Header["alg"])
 		}
@@ -55,7 +51,7 @@ func IsAuthorized(requestToken string, secret string) (bool, error) {
 
 // ExtractIDFromToken refreshToken 에서 id 추출
 func ExtractIDFromToken(requestToken string, secret string) (*domain.ID, error) {
-	token, err := jwt.Parse(requestToken, func(token *jwt.Token) (interface{}, error) {
+	token, err := jwt.Parse(requestToken, func(token *jwt.Token) (any, error) {
 		if _, ok := token.Method.(*jwt.SigningMethodHMAC); !ok {
 			return nil, fmt.Errorf("unexpected signing method: %v", token.Header["alg"])
 		}

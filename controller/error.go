@@ -5,7 +5,7 @@ import (
 	"net/http"
 
 	"github.com/NARUBROWN/spine/pkg/httperr"
-	"github.com/janghanul090801/spine-clean-architecture/domain"
+	"github.com/hanull09/spine-clean-architecture/domain"
 )
 
 func respondError(err error) error {

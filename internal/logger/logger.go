@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/janghanul090801/spine-clean-architecture/config"
+	"github.com/hanull09/spine-clean-architecture/config"
 
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"

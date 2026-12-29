@@ -6,8 +6,8 @@ import (
 	"github.com/NARUBROWN/spine/core"
 	"github.com/NARUBROWN/spine/pkg/httperr"
 	"github.com/NARUBROWN/spine/pkg/spine"
-	"github.com/janghanul090801/spine-clean-architecture/config"
-	"github.com/janghanul090801/spine-clean-architecture/internal/token"
+	"github.com/hanull09/spine-clean-architecture/config"
+	"github.com/hanull09/spine-clean-architecture/internal/token"
 	"go.uber.org/zap"
 )
 
